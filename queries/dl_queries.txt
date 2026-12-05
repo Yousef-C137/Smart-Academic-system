@@ -1,0 +1,23 @@
+# ==========================================================
+# Smart Academic Advisor - Description Logic (DL) Queries
+# Run in Protégé -> DL Query tab with HermiT active
+# Check: "Instances" under "Query for"
+# ==========================================================
+
+# Query 1: Retrieve all students eligible to enroll in AI courses
+# Expected Result (Initial): maya
+# Expected Result (After updating attempt2 score to 50): maya, omar
+EligibleForAI
+
+# Query 2: Retrieve all students taught by Instructor drA
+# Expected Result: maya
+Student and (hasCourseInstructor value drA)
+
+# Query 3: Retrieve all assessment attempts meeting the passing threshold (score >= 50)
+# Expected Result (Initial): attempt1
+# Expected Result (After updating attempt2 score to 50): attempt1, attempt2
+PassingAttempt
+
+# Query 4: Retrieve all students who have passed cs101
+# Expected Result (Initial): maya
+Student and (passedCourse value cs101)

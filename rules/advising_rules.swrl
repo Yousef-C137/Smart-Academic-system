@@ -1,0 +1,11 @@
+# Rule 1: PassThresholdRule
+# Infers that a student passed a course when their assessment attempt is classified as a PassingAttempt (score >= 50).
+PassingAttempt(?a) ^ byStudent(?a, ?s) ^ forCourse(?a, ?c) -> passedCourse(?s, ?c)
+
+# Rule 2: PrerequisiteEligibilityRule (Chained Reasoning)
+# Uses the inferred passedCourse relation from Rule 1 to determine eligibility for an AI course.
+AICourse(?ai) ^ requiresPrerequisite(?ai, ?prereq) ^ passedCourse(?s, ?prereq) -> EligibleForAI(?s)
+
+# Rule 3: CourseInstructorRule (Relational Join)
+# Connects a student directly to the instructor of any course they are enrolled in.
+Student(?s) ^ Course(?c) ^ Instructor(?i) ^ enrolledIn(?s, ?c) ^ taughtBy(?c, ?i) -> hasCourseInstructor(?s, ?i)

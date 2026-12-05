@@ -1,0 +1,448 @@
+<?xml version="1.0"?>
+<Ontology xmlns="http://www.w3.org/2002/07/owl#"
+     xml:base="http://www.semanticweb.org/academic-system"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     ontologyIRI="http://www.semanticweb.org/academic-system">
+    <Prefix name="" IRI="http://www.semanticweb.org/academic-system/"/>
+    <Prefix name="owl" IRI="http://www.w3.org/2002/07/owl#"/>
+    <Prefix name="rdf" IRI="http://www.w3.org/1999/02/22-rdf-syntax-ns#"/>
+    <Prefix name="xml" IRI="http://www.w3.org/XML/1998/namespace"/>
+    <Prefix name="xsd" IRI="http://www.w3.org/2001/XMLSchema#"/>
+    <Prefix name="rdfs" IRI="http://www.w3.org/2000/01/rdf-schema#"/>
+    <Prefix name="swrl" IRI="http://www.w3.org/2003/11/swrl#"/>
+    <Prefix name="swrla" IRI="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#"/>
+    <Prefix name="swrlb" IRI="http://www.w3.org/2003/11/swrlb#"/>
+    <Prefix name="academic-system" IRI="http://www.semanticweb.org/academic-system#"/>
+    <Declaration>
+        <Class IRI="#AIcourse"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#assessment"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#course"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#eligibleforAI"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#instructor"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#passassessment"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#person"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#prerequisitecourse"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#student"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#bystudent"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#enrolledin"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#forcourse"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasinstructor"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#passedcourse"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#requireprerequisite"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#taughtby"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#score"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#ai301"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#attempt1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#attempt2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#cs101"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#drahmed"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#maya"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#omar"/>
+    </Declaration>
+    <Declaration>
+        <AnnotationProperty abbreviatedIRI="swrla:isRuleEnabled"/>
+    </Declaration>
+    <EquivalentClasses>
+        <Class IRI="#passassessment"/>
+        <ObjectIntersectionOf>
+            <Class IRI="#assessment"/>
+            <DataSomeValuesFrom>
+                <DataProperty IRI="#score"/>
+                <DatatypeRestriction>
+                    <Datatype abbreviatedIRI="xsd:integer"/>
+                    <FacetRestriction facet="http://www.w3.org/2001/XMLSchema#minInclusive">
+                        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">50</Literal>
+                    </FacetRestriction>
+                </DatatypeRestriction>
+            </DataSomeValuesFrom>
+        </ObjectIntersectionOf>
+    </EquivalentClasses>
+    <SubClassOf>
+        <Class IRI="#AIcourse"/>
+        <Class IRI="#course"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#instructor"/>
+        <Class IRI="#person"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#passassessment"/>
+        <Class IRI="#assessment"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#prerequisitecourse"/>
+        <Class IRI="#course"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#student"/>
+        <Class IRI="#person"/>
+    </SubClassOf>
+    <ClassAssertion>
+        <Class IRI="#AIcourse"/>
+        <NamedIndividual IRI="#ai301"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#course"/>
+        <NamedIndividual IRI="#ai301"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#assessment"/>
+        <NamedIndividual IRI="#attempt1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#assessment"/>
+        <NamedIndividual IRI="#attempt2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#course"/>
+        <NamedIndividual IRI="#cs101"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#instructor"/>
+        <NamedIndividual IRI="#drahmed"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#person"/>
+        <NamedIndividual IRI="#drahmed"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#eligibleforAI"/>
+        <NamedIndividual IRI="#maya"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#person"/>
+        <NamedIndividual IRI="#maya"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#student"/>
+        <NamedIndividual IRI="#maya"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#person"/>
+        <NamedIndividual IRI="#omar"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#student"/>
+        <NamedIndividual IRI="#omar"/>
+    </ClassAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#requireprerequisite"/>
+        <NamedIndividual IRI="#ai301"/>
+        <NamedIndividual IRI="#cs101"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#taughtby"/>
+        <NamedIndividual IRI="#ai301"/>
+        <NamedIndividual IRI="#drahmed"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#bystudent"/>
+        <NamedIndividual IRI="#attempt1"/>
+        <NamedIndividual IRI="#maya"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#forcourse"/>
+        <NamedIndividual IRI="#attempt1"/>
+        <NamedIndividual IRI="#cs101"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#bystudent"/>
+        <NamedIndividual IRI="#attempt2"/>
+        <NamedIndividual IRI="#omar"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#forcourse"/>
+        <NamedIndividual IRI="#attempt2"/>
+        <NamedIndividual IRI="#cs101"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#enrolledin"/>
+        <NamedIndividual IRI="#maya"/>
+        <NamedIndividual IRI="#ai301"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasinstructor"/>
+        <NamedIndividual IRI="#maya"/>
+        <NamedIndividual IRI="#drahmed"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#passedcourse"/>
+        <NamedIndividual IRI="#maya"/>
+        <NamedIndividual IRI="#cs101"/>
+    </ObjectPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#score"/>
+        <NamedIndividual IRI="#attempt1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">78</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#score"/>
+        <NamedIndividual IRI="#attempt2"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">49</Literal>
+    </DataPropertyAssertion>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#bystudent"/>
+        <Class IRI="#assessment"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#enrolledin"/>
+        <Class IRI="#person"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#enrolledin"/>
+        <Class IRI="#student"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#forcourse"/>
+        <Class IRI="#assessment"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasinstructor"/>
+        <Class IRI="#person"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasinstructor"/>
+        <Class IRI="#student"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#passedcourse"/>
+        <Class IRI="#person"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#passedcourse"/>
+        <Class IRI="#student"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#requireprerequisite"/>
+        <Class IRI="#course"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#taughtby"/>
+        <Class IRI="#course"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#bystudent"/>
+        <Class IRI="#person"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#bystudent"/>
+        <Class IRI="#student"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#enrolledin"/>
+        <Class IRI="#course"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#forcourse"/>
+        <Class IRI="#course"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasinstructor"/>
+        <Class IRI="#instructor"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasinstructor"/>
+        <Class IRI="#person"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#passedcourse"/>
+        <Class IRI="#course"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#requireprerequisite"/>
+        <Class IRI="#course"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#taughtby"/>
+        <Class IRI="#instructor"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#taughtby"/>
+        <Class IRI="#person"/>
+    </ObjectPropertyRange>
+    <DataPropertyDomain>
+        <DataProperty IRI="#score"/>
+        <Class IRI="#assessment"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="#score"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <DLSafeRule>
+        <Annotation>
+            <AnnotationProperty abbreviatedIRI="swrla:isRuleEnabled"/>
+            <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">true</Literal>
+        </Annotation>
+        <Annotation>
+            <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+            <Literal></Literal>
+        </Annotation>
+        <Annotation>
+            <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+            <Literal>prerequisiterule</Literal>
+        </Annotation>
+        <Body>
+            <ClassAtom>
+                <Class IRI="#student"/>
+                <Variable IRI="http://www.semanticweb.org/megastore/ontologies/2026/11/untitled-ontology-2/s"/>
+            </ClassAtom>
+            <ObjectPropertyAtom>
+                <ObjectProperty IRI="#requireprerequisite"/>
+                <Variable IRI="http://www.semanticweb.org/megastore/ontologies/2026/11/untitled-ontology-2/c"/>
+                <Variable IRI="http://www.semanticweb.org/megastore/ontologies/2026/11/untitled-ontology-2/p"/>
+            </ObjectPropertyAtom>
+            <ObjectPropertyAtom>
+                <ObjectProperty IRI="#passedcourse"/>
+                <Variable IRI="http://www.semanticweb.org/megastore/ontologies/2026/11/untitled-ontology-2/s"/>
+                <Variable IRI="http://www.semanticweb.org/megastore/ontologies/2026/11/untitled-ontology-2/p"/>
+            </ObjectPropertyAtom>
+            <ClassAtom>
+                <Class IRI="#AIcourse"/>
+                <Variable IRI="http://www.semanticweb.org/megastore/ontologies/2026/11/untitled-ontology-2/c"/>
+            </ClassAtom>
+        </Body>
+        <Head>
+            <ClassAtom>
+                <Class IRI="#eligibleforAI"/>
+                <Variable IRI="http://www.semanticweb.org/megastore/ontologies/2026/11/untitled-ontology-2/s"/>
+            </ClassAtom>
+        </Head>
+    </DLSafeRule>
+    <DLSafeRule>
+        <Annotation>
+            <AnnotationProperty abbreviatedIRI="swrla:isRuleEnabled"/>
+            <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">true</Literal>
+        </Annotation>
+        <Annotation>
+            <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+            <Literal></Literal>
+        </Annotation>
+        <Annotation>
+            <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+            <Literal>passrule</Literal>
+        </Annotation>
+        <Body>
+            <ObjectPropertyAtom>
+                <ObjectProperty IRI="#bystudent"/>
+                <Variable IRI="http://www.semanticweb.org/megastore/ontologies/2026/11/untitled-ontology-2/a"/>
+                <Variable IRI="http://www.semanticweb.org/megastore/ontologies/2026/11/untitled-ontology-2/s"/>
+            </ObjectPropertyAtom>
+            <DataPropertyAtom>
+                <DataProperty IRI="#score"/>
+                <Variable IRI="http://www.semanticweb.org/megastore/ontologies/2026/11/untitled-ontology-2/a"/>
+                <Variable IRI="http://www.semanticweb.org/megastore/ontologies/2026/11/untitled-ontology-2/n"/>
+            </DataPropertyAtom>
+            <ClassAtom>
+                <Class IRI="#passassessment"/>
+                <Variable IRI="http://www.semanticweb.org/megastore/ontologies/2026/11/untitled-ontology-2/a"/>
+            </ClassAtom>
+            <ClassAtom>
+                <Class IRI="#assessment"/>
+                <Variable IRI="http://www.semanticweb.org/megastore/ontologies/2026/11/untitled-ontology-2/a"/>
+            </ClassAtom>
+            <ObjectPropertyAtom>
+                <ObjectProperty IRI="#forcourse"/>
+                <Variable IRI="http://www.semanticweb.org/megastore/ontologies/2026/11/untitled-ontology-2/a"/>
+                <Variable IRI="http://www.semanticweb.org/megastore/ontologies/2026/11/untitled-ontology-2/c"/>
+            </ObjectPropertyAtom>
+        </Body>
+        <Head>
+            <ObjectPropertyAtom>
+                <ObjectProperty IRI="#passedcourse"/>
+                <Variable IRI="http://www.semanticweb.org/megastore/ontologies/2026/11/untitled-ontology-2/s"/>
+                <Variable IRI="http://www.semanticweb.org/megastore/ontologies/2026/11/untitled-ontology-2/c"/>
+            </ObjectPropertyAtom>
+        </Head>
+    </DLSafeRule>
+    <DLSafeRule>
+        <Annotation>
+            <AnnotationProperty abbreviatedIRI="swrla:isRuleEnabled"/>
+            <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">true</Literal>
+        </Annotation>
+        <Annotation>
+            <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+            <Literal></Literal>
+        </Annotation>
+        <Annotation>
+            <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+            <Literal>courseinstructorrule</Literal>
+        </Annotation>
+        <Body>
+            <ObjectPropertyAtom>
+                <ObjectProperty IRI="#taughtby"/>
+                <Variable IRI="http://www.semanticweb.org/megastore/ontologies/2026/11/untitled-ontology-2/c"/>
+                <Variable IRI="http://www.semanticweb.org/megastore/ontologies/2026/11/untitled-ontology-2/t"/>
+            </ObjectPropertyAtom>
+            <ClassAtom>
+                <Class IRI="#student"/>
+                <Variable IRI="http://www.semanticweb.org/megastore/ontologies/2026/11/untitled-ontology-2/s"/>
+            </ClassAtom>
+            <ObjectPropertyAtom>
+                <ObjectProperty IRI="#enrolledin"/>
+                <Variable IRI="http://www.semanticweb.org/megastore/ontologies/2026/11/untitled-ontology-2/s"/>
+                <Variable IRI="http://www.semanticweb.org/megastore/ontologies/2026/11/untitled-ontology-2/c"/>
+            </ObjectPropertyAtom>
+        </Body>
+        <Head>
+            <ObjectPropertyAtom>
+                <ObjectProperty IRI="#hasinstructor"/>
+                <Variable IRI="http://www.semanticweb.org/megastore/ontologies/2026/11/untitled-ontology-2/s"/>
+                <Variable IRI="http://www.semanticweb.org/megastore/ontologies/2026/11/untitled-ontology-2/t"/>
+            </ObjectPropertyAtom>
+        </Head>
+    </DLSafeRule>
+</Ontology>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+

@@ -1,0 +1,556 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/academic-system/"
+     xml:base="http://www.semanticweb.org/academic-system/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:swrl="http://www.w3.org/2003/11/swrl#"
+     xmlns:swrla="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#"
+     xmlns:swrlb="http://www.w3.org/2003/11/swrlb#"
+     xmlns:academic-system="http://www.semanticweb.org/academic-system#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/academic-system"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled -->
+
+    <owl:AnnotationProperty rdf:about="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/academic-system#bystudent -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/academic-system#bystudent">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/academic-system#assessment"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/academic-system#person"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/academic-system#student"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/academic-system#enrolledin -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/academic-system#enrolledin">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/academic-system#person"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/academic-system#student"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/academic-system#course"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/academic-system#forcourse -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/academic-system#forcourse">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/academic-system#assessment"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/academic-system#course"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/academic-system#hasinstructor -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/academic-system#hasinstructor">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/academic-system#person"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/academic-system#student"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/academic-system#instructor"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/academic-system#person"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/academic-system#passedcourse -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/academic-system#passedcourse">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/academic-system#person"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/academic-system#student"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/academic-system#course"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/academic-system#requireprerequisite -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/academic-system#requireprerequisite">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/academic-system#course"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/academic-system#course"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/academic-system#taughtby -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/academic-system#taughtby">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/academic-system#course"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/academic-system#instructor"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/academic-system#person"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/academic-system#score -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/academic-system#score">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/academic-system#assessment"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/academic-system#AIcourse -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/academic-system#AIcourse">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/academic-system#course"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/academic-system#assessment -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/academic-system#assessment"/>
+    
+
+
+    <!-- http://www.semanticweb.org/academic-system#course -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/academic-system#course"/>
+    
+
+
+    <!-- http://www.semanticweb.org/academic-system#eligibleforAI -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/academic-system#eligibleforAI"/>
+    
+
+
+    <!-- http://www.semanticweb.org/academic-system#instructor -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/academic-system#instructor">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/academic-system#person"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/academic-system#passassessment -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/academic-system#passassessment">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/academic-system#assessment"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/academic-system#score"/>
+                        <owl:someValuesFrom>
+                            <rdfs:Datatype>
+                                <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+                                <owl:withRestrictions rdf:parseType="Collection">
+                                    <rdf:Description>
+                                        <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">50</xsd:minInclusive>
+                                    </rdf:Description>
+                                </owl:withRestrictions>
+                            </rdfs:Datatype>
+                        </owl:someValuesFrom>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/academic-system#assessment"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/academic-system#person -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/academic-system#person"/>
+    
+
+
+    <!-- http://www.semanticweb.org/academic-system#prerequisitecourse -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/academic-system#prerequisitecourse">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/academic-system#course"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/academic-system#student -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/academic-system#student">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/academic-system#person"/>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/academic-system#ai301 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/academic-system#ai301">
+        <rdf:type rdf:resource="http://www.semanticweb.org/academic-system#AIcourse"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/academic-system#course"/>
+        <academic-system:requireprerequisite rdf:resource="http://www.semanticweb.org/academic-system#cs101"/>
+        <academic-system:taughtby rdf:resource="http://www.semanticweb.org/academic-system#drahmed"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/academic-system#attempt1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/academic-system#attempt1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/academic-system#assessment"/>
+        <academic-system:bystudent rdf:resource="http://www.semanticweb.org/academic-system#maya"/>
+        <academic-system:forcourse rdf:resource="http://www.semanticweb.org/academic-system#cs101"/>
+        <academic-system:score rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">78</academic-system:score>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/academic-system#attempt2 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/academic-system#attempt2">
+        <rdf:type rdf:resource="http://www.semanticweb.org/academic-system#assessment"/>
+        <academic-system:bystudent rdf:resource="http://www.semanticweb.org/academic-system#omar"/>
+        <academic-system:forcourse rdf:resource="http://www.semanticweb.org/academic-system#cs101"/>
+        <academic-system:score rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">49</academic-system:score>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/academic-system#cs101 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/academic-system#cs101">
+        <rdf:type rdf:resource="http://www.semanticweb.org/academic-system#course"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/academic-system#drahmed -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/academic-system#drahmed">
+        <rdf:type rdf:resource="http://www.semanticweb.org/academic-system#instructor"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/academic-system#person"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/academic-system#maya -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/academic-system#maya">
+        <rdf:type rdf:resource="http://www.semanticweb.org/academic-system#eligibleforAI"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/academic-system#person"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/academic-system#student"/>
+        <academic-system:enrolledin rdf:resource="http://www.semanticweb.org/academic-system#ai301"/>
+        <academic-system:hasinstructor rdf:resource="http://www.semanticweb.org/academic-system#drahmed"/>
+        <academic-system:passedcourse rdf:resource="http://www.semanticweb.org/academic-system#cs101"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/academic-system#omar -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/academic-system#omar">
+        <rdf:type rdf:resource="http://www.semanticweb.org/academic-system#person"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/academic-system#student"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Rules
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <rdf:Description rdf:about="http://www.semanticweb.org/megastore/ontologies/2026/11/untitled-ontology-2/s">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/megastore/ontologies/2026/11/untitled-ontology-2/c">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/megastore/ontologies/2026/11/untitled-ontology-2/p">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/megastore/ontologies/2026/11/untitled-ontology-2/a">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/megastore/ontologies/2026/11/untitled-ontology-2/n">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/megastore/ontologies/2026/11/untitled-ontology-2/t">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment></rdfs:comment>
+        <rdfs:label>passrule</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/academic-system#bystudent"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/megastore/ontologies/2026/11/untitled-ontology-2/a"/>
+                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/megastore/ontologies/2026/11/untitled-ontology-2/s"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/academic-system#score"/>
+                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/megastore/ontologies/2026/11/untitled-ontology-2/a"/>
+                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/megastore/ontologies/2026/11/untitled-ontology-2/n"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/academic-system#passassessment"/>
+                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/megastore/ontologies/2026/11/untitled-ontology-2/a"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                        <rdf:first>
+                                            <rdf:Description>
+                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                                                <swrl:classPredicate rdf:resource="http://www.semanticweb.org/academic-system#assessment"/>
+                                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/megastore/ontologies/2026/11/untitled-ontology-2/a"/>
+                                            </rdf:Description>
+                                        </rdf:first>
+                                        <rdf:rest>
+                                            <rdf:Description>
+                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                                <rdf:first>
+                                                    <rdf:Description>
+                                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/academic-system#forcourse"/>
+                                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/megastore/ontologies/2026/11/untitled-ontology-2/a"/>
+                                                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/megastore/ontologies/2026/11/untitled-ontology-2/c"/>
+                                                    </rdf:Description>
+                                                </rdf:first>
+                                                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                                            </rdf:Description>
+                                        </rdf:rest>
+                                    </rdf:Description>
+                                </rdf:rest>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/academic-system#passedcourse"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/megastore/ontologies/2026/11/untitled-ontology-2/s"/>
+                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/megastore/ontologies/2026/11/untitled-ontology-2/c"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment></rdfs:comment>
+        <rdfs:label>courseinstructorrule</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/academic-system#taughtby"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/megastore/ontologies/2026/11/untitled-ontology-2/c"/>
+                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/megastore/ontologies/2026/11/untitled-ontology-2/t"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                                <swrl:classPredicate rdf:resource="http://www.semanticweb.org/academic-system#student"/>
+                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/megastore/ontologies/2026/11/untitled-ontology-2/s"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/academic-system#enrolledin"/>
+                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/megastore/ontologies/2026/11/untitled-ontology-2/s"/>
+                                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/megastore/ontologies/2026/11/untitled-ontology-2/c"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/academic-system#hasinstructor"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/megastore/ontologies/2026/11/untitled-ontology-2/s"/>
+                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/megastore/ontologies/2026/11/untitled-ontology-2/t"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment></rdfs:comment>
+        <rdfs:label>prerequisiterule</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/academic-system#student"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/megastore/ontologies/2026/11/untitled-ontology-2/s"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/academic-system#requireprerequisite"/>
+                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/megastore/ontologies/2026/11/untitled-ontology-2/c"/>
+                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/megastore/ontologies/2026/11/untitled-ontology-2/p"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/academic-system#passedcourse"/>
+                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/megastore/ontologies/2026/11/untitled-ontology-2/s"/>
+                                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/megastore/ontologies/2026/11/untitled-ontology-2/p"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                        <rdf:first>
+                                            <rdf:Description>
+                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                                                <swrl:classPredicate rdf:resource="http://www.semanticweb.org/academic-system#AIcourse"/>
+                                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/megastore/ontologies/2026/11/untitled-ontology-2/c"/>
+                                            </rdf:Description>
+                                        </rdf:first>
+                                        <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                                    </rdf:Description>
+                                </rdf:rest>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/academic-system#eligibleforAI"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/megastore/ontologies/2026/11/untitled-ontology-2/s"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
